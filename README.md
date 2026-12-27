@@ -14,15 +14,15 @@ I build web apps end to end, from the database and REST/GraphQL APIs to the Reac
 | Project | What it is | Stack |
 |---|---|---|
 | **Dambog** · [backend](https://github.com/HABIBULLO77/dambog) · [frontend](https://github.com/HABIBULLO77/dambog-react) | Online shoe store with a customer site and a server-rendered admin panel. Built solo, from planning to implementation. | TypeScript, Express, MongoDB, React, Redux Toolkit, MUI |
-| **Nestar** · [frontend](https://github.com/HABIBULLO77/nestar-demo) · [backend](https://github.com/Habibulo/nestar) | Real-estate listing platform | Next.js, Apollo Client, GraphQL, NestJS |
 | **MomoGram** · [repo](https://github.com/HABIBULLO77/MomoGram) | Social media app (in progress) | React, TypeScript, TanStack Query, React Hook Form, Zod, Appwrite |
 
 ## 🛠️ Tech stack
 
-**Frontend:** TypeScript · JavaScript · React · Next.js · Redux Toolkit · TanStack Query · MUI · Tailwind CSS · HTML/CSS
-**Backend:** Node.js · Express · NestJS · GraphQL (Apollo) · REST
+**Frontend:** TypeScript · JavaScript · React · Redux Toolkit · TanStack Query · MUI · HTML/CSS
+**Backend:** Node.js · Express · REST API · JWT auth · Multer
 **Database:** MongoDB (Mongoose) · MySQL
 **Tools:** Git · GitHub · VS Code · Postman
+**Learning:** Next.js · NestJS · GraphQL
 **Also:** Python (machine learning basics: [image classification](https://github.com/HABIBULLO77/Dog-and-Cat-Classification), [face mask detection](https://github.com/HABIBULLO77/face-mask-detection))
 
 ## 📊 GitHub stats
