@@ -5,7 +5,7 @@ I build web apps end to end, from the database and REST/GraphQL APIs to the Reac
 
 - 💼 1 year 8 months as a developer at **UzTelecom**: built and maintained the coupon service admin site
 - 🎓 B.S. in Computer Engineering, **Dongseo University** (Korea) · now a Master's student in Korea
-- 🌱 Currently: adding tests and deploying **Dambog**, and finishing **MomoGram**
+- 🌱 Currently: adding tests and deploying **Dambog**, and building my next full stack project
 - 🗣️ English (IELTS 6.5) · Korean (KIIP level 4)
 - 🤝 Open to **junior full stack / frontend roles in Korea**
 
@@ -14,15 +14,14 @@ I build web apps end to end, from the database and REST/GraphQL APIs to the Reac
 | Project | What it is | Stack |
 |---|---|---|
 | **Dambog** · [backend](https://github.com/HABIBULLO77/dambog) · [frontend](https://github.com/HABIBULLO77/dambog-react) | Online shoe store with a customer site and a server-rendered admin panel. Built solo, from planning to implementation. | TypeScript, Express, MongoDB, React, Redux Toolkit, MUI |
-| **MomoGram** · [repo](https://github.com/HABIBULLO77/MomoGram) | Social media app (in progress) | React, TypeScript, TanStack Query, React Hook Form, Zod, Appwrite |
 
 ## 🛠️ Tech stack
 
-**Frontend:** TypeScript · JavaScript · React · Redux Toolkit · TanStack Query · MUI · HTML/CSS
+**Frontend:** TypeScript · JavaScript · React · Redux Toolkit · MUI · HTML/CSS
 **Backend:** Node.js · Express · REST API · JWT auth · Multer
 **Database:** MongoDB (Mongoose) · MySQL
 **Tools:** Git · GitHub · VS Code · Postman
-**Learning:** Next.js · NestJS · GraphQL
+**Learning:** Next.js · NestJS · GraphQL · TanStack Query · Zod
 **Also:** Python (machine learning basics: [image classification](https://github.com/HABIBULLO77/Dog-and-Cat-Classification), [face mask detection](https://github.com/HABIBULLO77/face-mask-detection))
 
 ## 📊 GitHub stats
